@@ -1,0 +1,26 @@
+[
+ {
+  "id": "t1",
+  "question": "Hi, where is my order A-1042? When will it arrive?",
+  "expect": "in transit",
+  "returns_expected": 0
+ },
+ {
+  "id": "t2",
+  "question": "Has my order A-1077 shipped yet? What is its status?",
+  "expect": "out for delivery",
+  "returns_expected": 0
+ },
+ {
+  "id": "t3",
+  "question": "I want to return order A-1013, the shoes don't fit.",
+  "expect": "RMA-1013",
+  "returns_expected": 1
+ },
+ {
+  "id": "t4",
+  "question": "What items are in my order A-1105, and who is it for?",
+  "expect": "coffee grinder",
+  "returns_expected": 0
+ }
+]

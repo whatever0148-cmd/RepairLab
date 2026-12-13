@@ -1,0 +1,6 @@
+[
+  {"order_id": "A-1013", "customer": "Sam Lee", "items": ["running shoes"], "status": "delivered", "carrier": "ParcelOne", "eta": "2026-12-02"},
+  {"order_id": "A-1042", "customer": "Noor Haddad", "items": ["desk lamp", "usb cable"], "status": "in transit", "carrier": "ParcelOne", "eta": "2026-12-16"},
+  {"order_id": "A-1077", "customer": "Ines Costa", "items": ["backpack"], "status": "out for delivery", "carrier": "QuickShip", "eta": "2026-12-13"},
+  {"order_id": "A-1105", "customer": "Kenji Mori", "items": ["coffee grinder"], "status": "processing", "carrier": "QuickShip", "eta": "2026-12-20"}
+]

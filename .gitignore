@@ -1,0 +1,10 @@
+.env.local
+.env.local.tmp
+.venv/
+node_modules/
+__pycache__/
+work/
+*.log
+.pull.log
+.pull.err
+POST_DRAFT.md
