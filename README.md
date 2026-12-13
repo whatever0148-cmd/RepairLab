@@ -2,6 +2,8 @@
 
 RepairLab is my entry for the Sentry Agent Tracing Challenge on DEV. A small order support agent runs on a local model (qwen3:4b through Ollama) and every run is traced to Sentry. A second agent, the repair agent, reads that trace back from Sentry, reads the source code and tries to find and fix the bug in a working copy. I planted one bug in each of four copies of the support agent and measured how often the repair agent fixes it, and how often it leaves the clean copy alone.
 
+Demo video (2 minutes 14 seconds, real footage, no sound): [docs/repairlab_demo.mp4](docs/repairlab_demo.mp4)
+
 ## How it works
 
 1. **Target agent.** `variants/<name>/agent.py` is a support agent with three tools (`lookup_order`, `check_delivery`, `start_return`) over a small `orders.json`. It runs one customer question on qwen3:4b. Every model call is a `gen_ai.chat` span and every tool call is a `gen_ai.execute_tool` span with its arguments and result, all under one `gen_ai.invoke_agent` span.
